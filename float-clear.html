@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Практика з float та clear</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    .left {
+      float: left;
+      width: 130px;
+      height: 100px;
+      background-color: #dfe;
+      border: 1px solid #8b8;
+      margin: 8px;
+      text-align: center;
+      line-height: 100px;
+    }
+
+    .right {
+      float: right;
+      width: 130px;
+      height: 100px;
+      background-color: #efd;
+      border: 1px solid #8b8;
+      margin: 8px;
+      text-align: center;
+      line-height: 100px;
+    }
+
+    .clear {
+      clear: both;
+    }
+
+    
+    .text {
+      background-color: #f0f0f0;
+      padding: 10px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Float та Clear</h1>
+
+  <p>Це приклад використання float. Ліві блоки «приклеюються» до лівого краю, а праві — до правого. Текст обтікає ці блоки.</p>
+
+  <div class="left">Лівий блок 1</div>
+  <div class="right">Правий блок 1</div>
+
+  <p class="text">
+    Тут видно, як текст обтікає плаваючі блоки. Використання float дозволяє розташовувати елементи поруч без використання таблиць чи flex.
+  </p>
+
+  <div class="left">Лівий блок 2</div>
+  <div class="right">Правий блок 2</div>
+
+  <p class="text">
+    Коли додаємо ще блоки, текст продовжує обтікати їх. Щоб наступні елементи не обтікали попередні блоки, застосовується clear.
+  </p>
+
+  <div class="clear"></div>
+
+  <div class="text">
+    Після застосування clear: both наступні елементи починаються з нового рядка і не обтікають попередні блоки.
+  </div>
+</body>
+</html>

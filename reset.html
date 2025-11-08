@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Reset.css vs без скидання стилів</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+  <link rel="stylesheet" href="https://meyerweb.com/eric/tools/css/reset/reset.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #f9f9f9;
+    }
+
+    .container {
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin-bottom: 20px;
+      background: #fff;
+    }
+
+    .title {
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 class="title">Reset.css: приклад експерименту</h1>
+
+  <div class="container">
+    <h2>Заголовок h2</h2>
+    <p>Тут видно, що після підключення reset.css усі стандартні відступи та поля браузера були скинуті. Наприклад, відстань між заголовком і абзацом стала однаковою, і список елементів не має стандартних маркерів та відступів.</p>
+    <ul>
+      <li>Перший елемент списку</li>
+      <li>Другий елемент списку</li>
+      <li>Третій елемент списку</li>
+    </ul>
+    <ol>
+      <li>Перший пункт нумерованого списку</li>
+      <li>Другий пункт</li>
+    </ol>
+  </div>
+
+  <div class="container">
+    <h2>Без reset.css</h2>
+    <p>Якби ми не підключали reset.css, браузер застосував би стандартні стилі: заголовки та абзаци мали б свої відступи, списки — стандартні маркери та відступи. Це може виглядати по-різному у різних браузерах.</p>
+  </div>
+
+</body>
+</html>

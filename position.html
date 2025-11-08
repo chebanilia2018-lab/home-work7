@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Position</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial; margin: 0; padding: 0; }
+
+    
+    .fixed {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: #333;
+      color: white;
+      padding: 10px;
+      z-index: 1000;
+    }
+
+    .content {
+      padding: 90px 20px; 
+    }
+
+    
+    .sticky {
+      position: sticky;
+      top: 10px;
+      background: gold;
+      padding: 8px;
+      margin: 20px 0;
+      border: 1px solid #444;
+    }
+
+    .box {
+      height: 400px;
+      background: linear-gradient(#fff, #eef);
+      margin-bottom: 20px;
+    }
+
+    
+    .static-block {
+      position: static;
+      background: #eee;
+      padding: 10px;
+      margin: 10px 0;
+    }
+
+    .relative-block {
+      position: relative;
+      top: 10px;
+      left: 20px;
+      background: #cfc;
+      padding: 10px;
+      margin: 10px 0;
+    }
+
+    .absolute-container {
+      position: relative; 
+      height: 150px;
+      background: #f0f0f0;
+      margin: 10px 0;
+      border: 1px solid #999;
+    }
+
+    .absolute-block {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: #fcc;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="fixed">Fixed header</div>
+
+  <div class="content">
+    <h1>Position</h1>
+
+    <div class="static-block">Static блок (за замовчуванням)</div>
+    <div class="relative-block">Relative блок (зміщено відносно свого місця)</div>
+
+    <div class="absolute-container">
+      Абсолютний контейнер
+      <div class="absolute-block">Absolute блок (відносно контейнера)</div>
+    </div>
+
+    <div class="sticky">Sticky блок (прилипає при прокрутці)</div>
+
+    <div class="box">Додатковий контент для прокрутки</div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Block та Inline</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .box { border: 2px dashed #2b7; padding: 12px; margin: 12px 0; }
+    .inline-sample { display: inline-block; padding: 6px 10px; background: #e3ffe3; border-radius: 6px; }
+    .block-sample { background: #f0f0f0; padding: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Block і Inline</h1>
+
+  <div class="box block-sample">
+    <h2>Block елемент</h2>
+    <p>Div займає всю ширину і починається з нового рядка.</p>
+  </div>
+
+  <p>Усередині абзацу використаємо <span class="inline-sample">span</span> — він не починає нового рядка.</p>
+</body>
+</html>

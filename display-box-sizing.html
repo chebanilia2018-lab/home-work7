@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Display та Box-sizing</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial; padding: 20px; }
+
+    h1 { margin-bottom: 20px; }
+
+    .wrap {
+      border: 1px solid #ddd;
+      padding: 10px;
+      margin-bottom: 30px;
+    }
+
+    .item {
+      width: 150px;
+      height: 60px;
+      margin: 6px;
+      padding: 8px;
+      border: 3px solid #333;
+      text-align: center;
+      line-height: 60px;
+    }
+
+    
+    .block { display: block; background: #f0f0f0; }
+    .inline { display: inline; background: #d0f0ff; }
+    .inline-block { display: inline-block; background: #ffd0d0; }
+    .flex { display: flex; justify-content: space-between; background: #f0ffd0; padding: 10px; }
+
+    
+    .border-box { box-sizing: border-box; background: #d9f7d9; }
+    .content-box { box-sizing: content-box; background: #f7d9d9; }
+  </style>
+</head>
+<body>
+  <h1>Вивчення CSS властивостей: Display та Box-sizing</h1>
+
+  <div class="wrap">
+    <h2>Display типи</h2>
+    <p>Тут показані різні типи відображення елементів:</p>
+
+    <div class="item block">Block</div>
+    <div class="item inline">Inline</div>
+    <div class="item inline-block">Inline-block</div>
+
+    <div class="flex">
+      <div class="item">Flex 1</div>
+      <div class="item">Flex 2</div>
+      <div class="item">Flex 3</div>
+    </div>
+
+    <p>Block елемент займає всю ширину, Inline елемент йде в рядок, Inline-block можна розміщувати в рядок, зберігаючи розміри, Flex дозволяє гнучко розподіляти елементи в контейнері.</p>
+  </div>
+
+  <div class="wrap">
+    <h2>Box-sizing</h2>
+    <p>Порівняння двох способів обчислення розмірів блоків:</p>
+
+    <div class="item border-box">border-box</div>
+    <div class="item content-box">content-box</div>
+
+    <p>При border-box ширина і висота включають padding та border. При content-box padding і border додаються до розмірів, змінюючи фактичний розмір блока.</p>
+  </div>
+</body>
+</html>
