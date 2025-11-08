@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Block та Inline</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    
+    .block-box {
+      background: #f0f0f0;
+      border: 2px solid #8b8;
+      padding: 12px;
+      margin-bottom: 15px;
+    }
+
+    .block-box h2 {
+      margin-top: 0;
+    }
+
+    .inline-sample {
+      display: inline-block;
+      background: #e3ffe3;
+      padding: 6px 10px;
+      border-radius: 6px;
+      margin-right: 6px;
+    }
+
+    .inline-sample2 {
+      display: inline-block;
+      background: #ffe3e3;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Робота з блоковими та інлайновими елементами</h1>
+
+
+  <div class="block-box">
+    <h2>Блоковий елемент 1</h2>
+    <p>Цей div займає всю ширину і починається з нового рядка.</p>
+  </div>
+
+  <div class="block-box">
+    <h2>Блоковий елемент 2</h2>
+    <p>Ще один блоковий div для демонстрації.</p>
+  </div>
+
+  
+  <p>
+    Тут показано кілька інлайнових елементів:
+    <span class="inline-sample">span 1</span>
+    <span class="inline-sample">span 2</span>
+    <span class="inline-sample2">span 3</span>
+    — вони не починають нового рядка.
+  </p>
+
+</body>
+</html>
